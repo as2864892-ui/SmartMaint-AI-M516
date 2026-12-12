@@ -277,10 +277,12 @@ elif page == "Model Performance":
         use_container_width=True
     )
 
-    st.bar_chart(
-        comparison.set_index("Model")[
-            ["Precision", "Recall", "F1", "ROC_AUC"]
-        ]
+   st.bar_chart(
+    comparison.set_index("Model")[
+        ["Precision", "Recall", "F1", "ROC_AUC"]
+    ],
+    stack=False
+       ]
     )
 
     st.subheader("Maintenance Strategy Benchmark")
