@@ -271,10 +271,21 @@ elif page == "Model Performance":
     comparison = load_report(
         "model_comparison.csv"
     )
-
-    st.dataframe(
-        comparison,
-        use_container_width=True
+st.dataframe(
+    drift,
+    use_container_width=True,
+    column_config={
+        "KS_Statistic": st.column_config.NumberColumn(
+            "KS Statistic",
+            format="%.4f"
+        ),
+        "P_Value": st.column_config.NumberColumn(
+            "P-Value",
+            format="%.2e"
+        )
+    }
+)
+    
     )
 
    st.bar_chart(
