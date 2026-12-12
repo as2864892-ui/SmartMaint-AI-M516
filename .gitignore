@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.vs/
+.vscode/
+.ipynb_checkpoints/
+.pytest_cache/
+mlruns/
+mlartifacts/
+mlflow.db
+reproduced/
+.DS_Store
