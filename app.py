@@ -16,13 +16,13 @@ BASE = Path(__file__).resolve().parent
 @st.cache_resource
 def load_model():
     return joblib.load(
-        BASE / "models/smartmaint_model.pkl"
+BASE / "smartmaint_model.pkl"
     )
 
 @st.cache_data
 def load_report(filename):
     return pd.read_csv(
-        BASE / "reports" / filename
+BASE / filename
     )
 
 artifact = load_model()
