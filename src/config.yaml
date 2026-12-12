@@ -1,0 +1,35 @@
+project:
+  name: SmartMaint AI
+  module: M516
+
+data:
+  raw_path: ai4i2020.csv
+  processed_path: processed_data.csv
+  target: Machine failure
+  development_ratio: 0.80
+
+validation:
+  method: ordered_expanding_window
+  n_splits: 4
+  random_seed: 42
+
+model:
+  name: Random Forest
+  n_estimators: 200
+  max_depth: 10
+  class_weight: balanced
+  random_state: 42
+  threshold: 0.02
+  default_threshold: 0.50
+
+business:
+  failure_cost_eur: 5000
+  inspection_cost_eur: 250
+  assumed_intervention_effectiveness: 1.0
+
+monitoring:
+  ks_threshold: 0.10
+  latency_target_ms: 2000
+
+outputs:
+  model_path: smartmaint_model.pkl
