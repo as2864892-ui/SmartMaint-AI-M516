@@ -1,0 +1,10 @@
+Feature,Importance
+Wear_torque_interaction,0.40882633764843296
+Mechanical_power_W,0.21581351292697662
+Type,0.12368639179969945
+Tool wear min,0.07626932863295155
+Torque Nm,0.05857278917264168
+Process temperature K,0.0014485581782672785
+Temperature_difference,-0.0034781945568496788
+Rotational speed rpm,-0.005093336085654187
+Air temperature K,-0.011538514062678917

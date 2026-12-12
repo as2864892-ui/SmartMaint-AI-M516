@@ -1,0 +1,6 @@
+Test,Expected_Acceptance,Actual_Acceptance,Result
+Valid Input,True,True,PASS
+Missing Value,False,False,PASS
+Negative Speed,False,False,PASS
+Negative Tool Wear,False,False,PASS
+Invalid Category,False,False,PASS

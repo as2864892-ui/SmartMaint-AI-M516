@@ -1,0 +1,9 @@
+Feature,KS_Statistic,P_Value,Drift
+Air temperature K,0.582875,3.53e-321,Detected
+Process temperature K,0.322125,1.3459825114922253e-147,Detected
+Rotational speed rpm,0.017125,0.7320169818054364,Low
+Torque Nm,0.017125,0.7320169818054364,Low
+Tool wear min,0.02,0.5401476562409842,Low
+Temperature_difference,0.695375,2.12e-321,Detected
+Mechanical_power_W,0.015625,0.8259993308928486,Low
+Wear_torque_interaction,0.02475,0.2781507533084026,Low
