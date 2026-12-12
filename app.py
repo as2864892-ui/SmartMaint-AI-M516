@@ -265,37 +265,24 @@ elif page == "Model Performance":
         "Precision",
         f"{scores['Precision']:.2%}"
     )
-
     st.subheader("Model Validation Comparison")
 
     comparison = load_report(
         "model_comparison.csv"
     )
-st.dataframe(
-    drift,
-    use_container_width=True,
-    column_config={
-        "KS_Statistic": st.column_config.NumberColumn(
-            "KS Statistic",
-            format="%.4f"
-        ),
-        "P_Value": st.column_config.NumberColumn(
-            "P-Value",
-            format="%.2e"
-        )
-    }
-)
-    
+
+    st.dataframe(
+        comparison,
+        use_container_width=True
     )
 
-   st.bar_chart(
-    comparison.set_index("Model")[
-        ["Precision", "Recall", "F1", "ROC_AUC"]
-    ],
-    stack=False
-       ]
+    st.bar_chart(
+        comparison.set_index("Model")[
+            ["Precision", "Recall", "F1", "ROC_AUC"]
+        ],
+        stack=False
     )
-
+   
     st.subheader("Maintenance Strategy Benchmark")
 
     st.dataframe(
