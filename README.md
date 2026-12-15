@@ -9,15 +9,15 @@
 
 ## Project Overview
 
-SmartMaint AI is a machine learning-based decision-support application designed to identify industrial machine failure conditions and evaluate maintenance strategies. The system combines operational sensor data, engineering-based feature extraction, predictive classification and simulated financial analysis.
+SmartMaint AI is a decision support software that applies machine learning techniques to detect failure conditions in industrial machines and assess the maintenance policies. SmartMaint AI incorporates information from sensors, engineering features, prediction and classification, and finance simulation.
 
 ## Business Objectives
 
-- Identify abnormal machine operating conditions.
-- Reduce missed machine failures.
-- Compare machine learning and rule-based maintenance strategies.
-- Evaluate hypothetical maintenance cost reductions.
-- Provide an interactive and reproducible decision-support application.
+- Detect abnormal machine operational status.
+- Decrease machine failure misses.
+- Compare machine learning versus rules-based maintenance approaches.
+- Estimate potential maintenance cost savings.
+- Offer an interactive and reproducible decision support tool.
 
 ## Dataset
 
@@ -63,7 +63,7 @@ Three engineering-based features were created: temperature difference, mechanica
 | Average Precision | 79.45% |
 | Decision threshold | 0.02 |
 
-The threshold-optimised Random Forest detected 38 of 39 failures in the 2,000-record holdout dataset, with one missed failure and 236 false alarms.
+The threshold-optimised Random Forest classified 38 out of 39 failures in the 2,000-record holdout dataset, with one failure misclassified and 236 false alarms.
 
 ## Business Evaluation
 
@@ -86,14 +86,14 @@ Dataset → Data Validation → Feature Engineering → Model Training → Thres
 
 ## Application Features
 
-- Interactive machine condition classification
-- Default and high-recall maintenance strategies
-- Model performance dashboard
-- Feature importance analysis
-- Business cost simulator
-- Product category performance analysis
-- Distribution shift monitoring
-- Robustness and latency results
+- Interactive Classification of Machine Condition
+- Default & High Recall Maintenance Approaches
+- Performance Dashboard for Models
+- Feature Importance Study
+- Cost Simulator for Business
+- Performance Analysis of Product Categories
+- Distribution Shift Monitoring
+- Robustness & Latency Results
 
 ## Repository Structure
 
@@ -148,24 +148,24 @@ Launch the application:
 
 `python -m streamlit run app.py`
 
-The reproduced model and evaluation results are saved in a separate reproduced directory without overwriting the deployed model.
+The copied model and evaluation scores are stored in a new reproduced directory without replacing the deployed model.
 
-The complete four-model comparison and MLflow experiment tracking are available in the main notebook. Additional notebook dependencies include XGBoost and MLflow.
+The full four-model comparison and MLflow experiment logging can be found in the primary notebook. The other notebook dependencies include XGBoost and MLflow.
 
 ## Reproducibility
 
-All ten automated tests passed. The independently rerun Random Forest pipeline reproduced all six reported evaluation metrics within the specified numerical tolerance.
+All ten automated test cases succeeded. All six reported evaluation metrics were independently confirmed in the new run of the Random Forest pipeline.
 
 ## Limitations
 
-- Synthetic data limits industrial generalisability.
-- The model produces condition classifications rather than verified future failure forecasts.
-- The dataset is highly imbalanced.
-- The optimised threshold generates substantial false alarms.
-- Three numerical features demonstrated distribution shifts.
-- Model risk scores are not calibrated real-world failure probabilities.
-- Financial savings are simulated.
-- Live industrial validation is required before operational adoption.
+- The use of synthetic data leads to limited generalisability in industry.
+- The model provides condition categorisations and not verified failure predictions.
+- There is a strong imbalance in the data set.
+- The optimal threshold creates numerous false positives.
+- Three numerical variables had distribution changes.
+- Model risk scores are not calibrated to real-life failure probabilities.
+- Cost savings are calculated.
+- Industrial testing is needed for implementation.
 
 ## Intended Use
 
